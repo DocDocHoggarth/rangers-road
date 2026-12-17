@@ -28,15 +28,9 @@ The whole app is about 470 KB and works offline once it has been opened.
 | `paper.png`, `paper-night.png`, `tools/make-paper.py` | The paper grain tiles for daylight and candlelight, and the script that made them |
 | `sheet-script.gs` | The Google Apps Script for the Sheet backup. It is not loaded by the app. |
 
-## Put it online with GitHub Pages
-
-1. Put these files in the root of a public repository.
-2. In the repository, open Settings, then Pages. Under "Build and deployment", choose "Deploy from a branch", pick `main` and `/ (root)`, and save.
-3. After a minute the app is live at `https://<your-username>.github.io/<repository-name>/`.
-
 ## Install on an iPhone
 
-1. Open the address above in Safari.
+1. Open this address in Safari: After a minute the app is live at `https://DocDocHoggarth.github.io/rangers-road/`.
 2. Tap the Share button, then "Add to Home Screen".
 3. Open the app from the home screen and do the first trials there. The home screen app keeps its own data, separate from the Safari tab.
 
